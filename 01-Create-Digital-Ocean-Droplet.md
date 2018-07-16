@@ -1,7 +1,10 @@
-# Setting up Digital Ocean 
+# Create a Droplet
 
 ## Step one 
-Creat RSA key pair in PuttyGen 
+choose an image
+![]()
+## step two
+
 
 on digital Ocean team/settings
 use Add SSH Key tab and paste in Public key 
